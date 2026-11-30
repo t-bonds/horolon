@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "c8700c1d6b9555fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "6aef6e77e92c7e57",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a1d3fa9d70b35af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Welcome/Conventions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Conventions"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b7d0fe90978e32c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "e750c10836762461",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e85fc3a50cd5750",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e4f86cdbd2b701a7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "588ad6ff82dbaa0c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c658c70216e01a0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7177ba29190997f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9e1d57af0fec1a1a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "1e873dc4f8c38449",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "ea10a111597238d9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2714e64114a54ca7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "d13cf6d712005057",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3a1d3fa9d70b35af",
+  "lastOpenFiles": [
+    "000_Index.md",
+    "11 People & Figures/The Cronarchs.md",
+    "12 Campaign & Meta/Loremaster Plan.md",
+    "12 Campaign & Meta/Open Questions.md",
+    "12 Campaign & Meta/Approvals Pending.md",
+    "02 Continent & Geography/Provinces/Qahristahn - The Ignan Canyons.md",
+    "02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks.md",
+    "02 Continent & Geography/Provinces/Akashatala - The Auran Heights.md",
+    "01 World & Cosmology/Greenora.md",
+    "00 Welcome/Conventions.md",
+    "00 Welcome/Home.md",
+    "07 Society & Culture/Society and Culture.md",
+    "07 Society & Culture/Languages - Primordial.md",
+    "Milonui.md",
+    "Approvals_Pending.md",
+    "World_Greenora.md",
+    "Mainspring.md",
+    "Open_Questions.md",
+    "Analytical_Engine.md",
+    "Notable_Figures.md",
+    "Minor_Settlements.md",
+    "Species_of_Chaturstahn.md",
+    "Guardians_of_Celestis.md",
+    "Geopolitics.md",
+    "Caeden_Weirwell.md",
+    "Clockwork_Cant.md",
+    "_archive_v1"
+  ]
+}
