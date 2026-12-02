@@ -26,7 +26,7 @@ Deities do not take true forms; they communicate through **visions** — a "life
 
 ### Pantheon structure ⏳
 - The gods do **not** sit in council — there is no pantheon parliament and no divine law above them. In the Age of Deific Influence each deity acts alone, through visions and chosen agents, which is why the same calamity season can see two gods working at cross-purposes in the same city ⏳.
-- **Demigods and the Chosen** — beings with one divine parent act as intermediaries between god and mortal. On Chaturstahn the only known example is [[11 People & Figures/Notable Figures#Kirin Cedric — the Timekeeper of Faarfii|Kirin Cedric]], daughter of Reversa (see [[12 Campaign & Meta/Geopolitics]]); elsewhere "the Chosen" is the name given to the divine-touched ⏳.
+- **Demigods and the Chosen** — beings with one divine parent act as intermediaries between god and mortal. On Chaturstahn the only known example is [[11 People & Figures/Notable Figures#Kirin Cedric — the Timekeeper of Faarfii|Kirin Cedric]], daughter of Reversa (see [[Geopolitics]]); elsewhere "the Chosen" is the name given to the divine-touched ⏳.
 - **The Unnamed Deity** — the joke about the moons (above) is the oldest religious text on Greenora, and nobody agrees who said it: Deja's archivists claim a death-god's gallows humor, Reversa's hidden cult claims she was teasing about time, and a shore sect on Iomlaine insists it was Envosia, who trims buds and finds naming things funny ⏳. The joke is why "First Moon" and "Second Moon" remain the official names in every almanac ⏳.
 
 ### Pairs & tensions ⏳
@@ -100,16 +100,16 @@ Among Greenora's continents, [[02 Continent & Geography/Chaturstahn]] (modern na
 - It is the **only continent ruled by a single nation** — Horolon is a continent-nation.
 - It leads the world in **arcanomechanical ("clockpunk") engineering**.
 - It is the secret seat of **Reversa's** veneration: Horolon's Sanctity of Motion worships the Goddess of Time without knowing her name, and Horolon is the only land where **backwards time travel is a capital crime**.
-- Its calamity — **year 3,554** — is the wound at the heart of the present story: the heroes of the party *It's About Time* were spirited away from Chaturstahn at the moment of the strike to **Faarfii**, a safe haven Outside of Time where the year is 4,655 (see [[12 Campaign & Meta/Geopolitics]]).
+- Its calamity — **year 3,554** — is the wound at the heart of the present story: the heroes of the party *It's About Time* were spirited away from Chaturstahn at the moment of the strike to **Faarfii**, a safe haven Outside of Time where the year is 4,655 (see [[Geopolitics]]).
 - The other continents' calamities are staggered around it; the Age of Calamity is rolling across Greenora one landmass at a time.
 - **The Withering as the world's warning ⏳.** Every calamity on record follows the collapse of a continent's central wonder or infrastructure: Iomlaine's Minam Tree rotted (2,845), Midgeheart sank into its sinkhole (3,225), Goblopolis's Royal Guard fell (3,306), Rhadamantha's volcano woke (3,801). Chaturstahn's own wound is the freshest and least understood — what silenced Celestis in 2,424 is unknown, and what struck Mainspring in 3,554 is unknown. Planetary scholars study Horolon precisely because nobody has explained it, and because the calamities so far show **no geographic or temporal pattern** ⏳ — so no landmass can claim to be safe next.
 - **The portal network ⏳.** Chaturstahn hosts the only known open gates between the Material Plane and the four Elemental Planes — the Year-0 portals (see [[04 History & Timeline/History of Chaturstahn]]). Whether they still leak energy after Celestis's fall is unknown (see Open Questions). Planar theorists on Tianshou and the Yorre Isles argue that the elemental flow through these gates is what keeps pressure equalized between the planes — if the gates sealed *or* burst, the consequences would not stop at Chaturstahn's shores ⏳.
-- **Tianshou's dependency ⏳.** Tianshou's divine-powered megacorporations run the most advanced technology on Greenora, but it has no arcane capability of its own: every arcanomechanical component in Tianshou is imported under license from Horolon, stamped and assayed under the Adamantium (VIII) regime (see [[09 Technology & Magic/Arcanomechanics]], [[09 Technology & Magic/Magic System of Horolon]]). Horolon holds the planet's only working monopoly on licensed arcanomechanics ⏳ — which is why Cronarch politics ripple far beyond its borders (see [[06 Economy & Trade/Trade Routes & Caravans]], [[12 Campaign & Meta/Geopolitics]]).
+- **Tianshou's dependency ⏳.** Tianshou's divine-powered megacorporations run the most advanced technology on Greenora, but it has no arcane capability of its own: every arcanomechanical component in Tianshou is imported under license from Horolon, stamped and assayed under the Adamantium (VIII) regime (see [[09 Technology & Magic/Arcanomechanics]], [[09 Technology & Magic/Magic System of Horolon]]). Horolon holds the planet's only working monopoly on licensed arcanomechanics ⏳ — which is why Cronarch politics ripple far beyond its borders (see [[06 Economy & Trade/Trade Routes & Caravans]], [[Geopolitics]]).
 
 ## Continents of Greenora
 - [[02 Continent & Geography/Chaturstahn]] (**Horolon**) — home of the Genasi; arcanomechanical clockpunk. *Subject of this vault — see "Why Chaturstahn matters" above.*
 - **Deannu'monce** — magitek hub powered by Aquamarantium, mined under the ocean.
-- **Faarfii** — island hidden behind treacherous tides; the "Final Bastion." Safe haven of the adventuring party *It's About Time*, located **Outside of Time** (see [[12 Campaign & Meta/Geopolitics]]).
+- **Faarfii** — island hidden behind treacherous tides; the "Final Bastion." Safe haven of the adventuring party *It's About Time*, located **Outside of Time** (see [[Geopolitics]]).
 - **Goblopolis** — isolated goblinoid kingdom of "peace within chaos"; fell at its calamity (3,306).
 - **Iomlaine** — nature-devoted continent; home of the Loch-Sleave keepers of the violet-leaved Minam Tree; succumbed to rot (2,845).
 - **Midgeheart** — coalition of Seven Kingdoms ruled from Figaro; avalanched into a sinkhole (3,225).
@@ -141,7 +141,7 @@ Among Greenora's continents, [[02 Continent & Geography/Chaturstahn]] (modern na
 See [[04 History & Timeline/History of Chaturstahn]] for the continent's own timeline.
 
 ## See also
-[[02 Continent & Geography/Chaturstahn]], [[02 Continent & Geography/Geography of Chaturstahn]], [[03 Nations & Politics/Horolon]], [[04 History & Timeline/History of Chaturstahn]], [[07 Society & Culture/Species of Chaturstahn]], [[08 Religion & Ideology/Religion and Ideology]], [[09 Technology & Magic/Arcanomechanics]], [[12 Campaign & Meta/Geopolitics]]
+[[02 Continent & Geography/Chaturstahn]], [[02 Continent & Geography/Geography of Chaturstahn]], [[03 Nations & Politics/Horolon]], [[04 History & Timeline/History of Chaturstahn]], [[07 Society & Culture/Species of Chaturstahn]], [[08 Religion & Ideology/Religion and Ideology]], [[09 Technology & Magic/Arcanomechanics]], [[Geopolitics]]
 
 ## Open Questions
 - Do First Moon and Second Moon have true names behind the Unnamed Deity's joke?

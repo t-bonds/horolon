@@ -30,7 +30,7 @@ Ana's uncle; seized the government in the **Clovis Coup** by declaring a false T
 
 - *Desire:* **stability at any price.** He believed — and still believes — that only a single hand on the mainspring could have held Horolon together through the water crises of the 3530s, and that mercy was a luxury the state could not afford. ⏳
 - *Flaw:* paranoia that became architecture — he dissolved the Cogs because he could not bear being outvoted; two Grand Dial judges were on his payroll ([[05 Government & Law/The Faces]]).
-- *Secret:* he did not plot alone. The **previous Lord Mercury** was involved (his intelligence apparatus carried the coup), and ⏳ foreign money — suspected Goblopolis fronts — funded the Tight Mainspring's first week ([[12 Campaign & Meta/Geopolitics]]). The full ledger was suppressed at trial by the Hand of Steel.
+- *Secret:* he did not plot alone. The **previous Lord Mercury** was involved (his intelligence apparatus carried the coup), and ⏳ foreign money — suspected Goblopolis fronts — funded the Tight Mainspring's first week ([[Geopolitics]]). The full ledger was suppressed at trial by the Hand of Steel.
 - *Debts:* owes his loyalists their silence; owes the state the Folly Amendment. Remnants loyal to him **may still plot** — the Hand of Steel still hunts them, and Edda Kragsted wants them struck from every record like the struck Cronarchs. He lives under house arrest in Metron Court's lower cells; Caeden visits him monthly. ⏳
 
 ## The Eleven Hands of the Dial
@@ -53,7 +53,7 @@ The executive ministers of [[05 Government & Law/The Dial]], seated at hours I�
 
 ## Kirin Cedric — the Timekeeper of Faarfii
 
-The party's primary helpful deuteragonist ([[12 Campaign & Meta/Geopolitics]]): the **demigod daughter of Reversa** (Goddess of Time), who appears as an **old, wise woman** on the tide-hidden island of **Faarfii** — "Outside of Time," where the year is 4,655. She is responsible for **rescuing the player characters from their continents at the moment of each calamity** and bringing them to Faarfii; her time-travel enables the party's journeys to just before each calamity. **She took Caeden from Chaturstahn at the 3,554 Withering** — that is the night his memory ends.
+The party's primary helpful deuteragonist ([[Geopolitics]]): the **demigod daughter of Reversa** (Goddess of Time), who appears as an **old, wise woman** on the tide-hidden island of **Faarfii** — "Outside of Time," where the year is 4,655. She is responsible for **rescuing the player characters from their continents at the moment of each calamity** and bringing them to Faarfii; her time-travel enables the party's journeys to just before each calamity. **She took Caeden from Chaturstahn at the 3,554 Withering** — that is the night his memory ends.
 
 - *Desire:* that no calamity ever lands unopposed — every continent warned in time.
 - *Flaw:* ⏳ she cannot travel to a time before her own birth, and she has begun to lose count of which loops she has already walked; the Faarfii year stays 4,655 no matter what the party changes.
@@ -77,7 +77,7 @@ Under Article VII the four provinces keep their own rulers; the Cronarchy's gove
 - **Pale Issa — Celestis pilgrim-guide** ⏳ (human; one of the glass-pane pilgrims legally allowed at the Forbidden Valley's edge — [[10 Settlements & Locations/Celestis]]). *Desire:* see the White City once, through glass, before she dies. *Flaw:* charges pilgrims for "warded" panes that are ordinary window-glass. *Secret:* she has crossed the outer wall three times at night; what she found inside is written in a notebook she keeps sewn into her coat lining. Entry to Celestis is a capital crime; scrying it is Class-III. ⏳
 
 ## See also
-[[11 People & Figures/Caeden Weirwell]], [[11 People & Figures/The Cronarchs]], [[05 Government & Law/The Dial]], [[05 Government & Law/Regnal Cycle]], [[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Everbell]], [[04 History & Timeline/History of Chaturstahn]], [[06 Economy & Trade/Guilds of Horolon]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Celestis]], [[12 Campaign & Meta/Geopolitics]], [[08 Religion & Ideology/Religion and Ideology]]
+[[11 People & Figures/Caeden Weirwell]], [[11 People & Figures/The Cronarchs]], [[05 Government & Law/The Dial]], [[05 Government & Law/Regnal Cycle]], [[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Everbell]], [[04 History & Timeline/History of Chaturstahn]], [[06 Economy & Trade/Guilds of Horolon]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Celestis]], [[Geopolitics]], [[08 Religion & Ideology/Religion and Ideology]]
 
 ## Open Questions
 See [[12 Campaign & Meta/Open Questions]] for the master list. Page-specific: provincial ruler names (Q16, proposals ⏳ above); the Dial incumbents' names/houses (⏳, mirrored from [[05 Government & Law/The Dial]]); Villiard I's sealed note to Vikram I (⏳); Clovis Bray's foreign ledger (⏳); whether Kirin Cedric can be met in Horolon at all (⏳ — Registry of Departures, Hand of Adamantium, says no).

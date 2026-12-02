@@ -69,7 +69,7 @@
 > *Archive clerk's dry note:* "Struck numbers are not deleted. They are relocated to the Everbell's small dials, where they keep time anyway."
 
 ## See also
-[[05 Government & Law/Regnal Cycle]], [[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Everbell]], [[05 Government & Law/The Dial]], [[05 Government & Law/Constitution of Villiard I]], [[11 People & Figures/Notable Figures]], [[11 People & Figures/Caeden Weirwell]], [[04 History & Timeline/History of Chaturstahn]], [[09 Technology & Magic/Chronometer Protocols]], [[12 Campaign & Meta/Geopolitics]]
+[[05 Government & Law/Regnal Cycle]], [[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Everbell]], [[05 Government & Law/The Dial]], [[05 Government & Law/Constitution of Villiard I]], [[11 People & Figures/Notable Figures]], [[11 People & Figures/Caeden Weirwell]], [[04 History & Timeline/History of Chaturstahn]], [[09 Technology & Magic/Chronometer Protocols]], [[Geopolitics]]
 
 ## Open Questions
 See [[12 Campaign & Meta/Open Questions]] for the master list. Page-specific: the full list of struck rulers beyond the 4th/9th/13th-claimant/Clovis (⏳ — Regnal Cycle asks the same); the names of rulers 5–12, 15–36, 49–76 (⏳ proposals above only where invented); the **numbering dispute** — [[05 Government & Law/Regnal Cycle]] records the schoolchild check "six completed Turns × 12 + 5 = 77" while the era line calls Ana the 5th of the **6th** Turn; whether Turn 1 ran short, or an earlier partial Turn exists, is a known scribal dispute in the Hall of Turns ⏳; which Cronarch's plate was on the Pivot in 3554 (⏳); whether the 13-strike Winding Down signal has ever been rehearsed (⏳).

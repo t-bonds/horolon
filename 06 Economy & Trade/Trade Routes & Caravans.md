@@ -59,7 +59,7 @@ Mainspring's **High Harbour** — the massive hollowed slice of the Mont with a 
 | Raw rare metals (mithral, adamantine) | **Scarce** — salvage from Celestis ruins + black market (Rhadamantha severed 3,801) | Very high — military/constructs; prices ~3× pre-fall |
 
 ## See also
-[[06 Economy & Trade/Economy of Horolon]], [[06 Economy & Trade/Guilds of Horolon]], [[06 Economy & Trade/The High Mint of Milonui]], [[06 Economy & Trade/Currency - The Tick]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/The Arteries]], [[10 Settlements & Locations/Minor Settlements]], [[02 Continent & Geography/Geography of Chaturstahn]], [[12 Campaign & Meta/Geopolitics]]
+[[06 Economy & Trade/Economy of Horolon]], [[06 Economy & Trade/Guilds of Horolon]], [[06 Economy & Trade/The High Mint of Milonui]], [[06 Economy & Trade/Currency - The Tick]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/The Arteries]], [[10 Settlements & Locations/Minor Settlements]], [[02 Continent & Geography/Geography of Chaturstahn]], [[Geopolitics]]
 
 ## Open Questions
 

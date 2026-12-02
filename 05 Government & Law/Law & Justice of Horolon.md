@@ -1,7 +1,7 @@
 # Law & Justice of Horolon — Crimes, Punishments, Courts, Prisons, and the Underground
 
 > **Status**: Active Development
-> **Provenance**: Archive-derived (the backwards-travel death penalty and its ideological basis are canon — see [[03 Nations & Politics/Horolon]] and [[12 Campaign & Meta/Geopolitics]]) + Loremaster-invented-pending detail (P3, card `t_49271bf6` — pending DM sign-off, see [[12 Campaign & Meta/Approvals Pending]])
+> **Provenance**: Archive-derived (the backwards-travel death penalty and its ideological basis are canon — see [[03 Nations & Politics/Horolon]] and [[Geopolitics]]) + Loremaster-invented-pending detail (P3, card `t_49271bf6` — pending DM sign-off, see [[12 Campaign & Meta/Approvals Pending]])
 
 > The legal system of the [[05 Government & Law/Government of Horolon|Cronarchy]], enforced by the [[05 Government & Law/The Faces|Faces]] and the Hand of Steel, and interpreted under the [[05 Government & Law/Constitution of Villiard I]].
 
@@ -27,7 +27,7 @@
 
 ## The crime of Regression (backwards time travel)
 
-**Backwards time travel is illegal, punishable by death** (canon — [[03 Nations & Politics/Horolon]], [[12 Campaign & Meta/Geopolitics]]). Forward travel is legal (10, 100+ years; some have not returned).
+**Backwards time travel is illegal, punishable by death** (canon — [[03 Nations & Politics/Horolon]], [[Geopolitics]]). Forward travel is legal (10, 100+ years; some have not returned).
 
 **Why death — see [[05 Government & Law/Constitution of Villiard I#Article_V_—_The_Article_of_Motion|Article V]] for the full three reasons** (ideological, cosmological, constitutional). Practically: the state cannot allow anyone to alter the timeline that the [[05 Government & Law/The Everbell]] judged legitimate.
 
@@ -57,7 +57,7 @@ The criminal underworld of Mainspring's lower tiers (the Dregs and Little Lockfo
 > *Dregs slang:* **"to run back"** = backwards time travel; **"a still man"** = someone whose rods were stilled (exiled or robbed); **"bell-touched"** = caught by the Everbell's sour tone; **"struck"** = erased, dead to the record.
 
 ## See also
-[[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Faces]], [[05 Government & Law/Constitution of Villiard I]], [[05 Government & Law/The Dial]], [[08 Religion & Ideology/Religion and Ideology]] (Sanctity of Motion), [[12 Campaign & Meta/Geopolitics]] (time-travel law), [[09 Technology & Magic/NGNE]], [[06 Economy & Trade/Currency - The Tick]], [[10 Settlements & Locations/Mainspring]]
+[[05 Government & Law/Government of Horolon]], [[05 Government & Law/The Faces]], [[05 Government & Law/Constitution of Villiard I]], [[05 Government & Law/The Dial]], [[08 Religion & Ideology/Religion and Ideology]] (Sanctity of Motion), [[Geopolitics]] (time-travel law), [[09 Technology & Magic/NGNE]], [[06 Economy & Trade/Currency - The Tick]], [[10 Settlements & Locations/Mainspring]]
 
 ## Open Questions
 

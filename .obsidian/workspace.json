@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Welcome/Conventions.md",
+                "file": "01 World & Cosmology/Geopolitics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Conventions"
+              "title": "Geopolitics"
             }
           }
         ]
@@ -182,8 +182,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3a1d3fa9d70b35af",
+  "active": "2e85fc3a50cd5750",
   "lastOpenFiles": [
+    "12 Campaign & Meta/In-World Documents/Airship Manifest — High Harbour to Tianshou.md",
+    "00 Welcome/Conventions.md",
     "000_Index.md",
     "11 People & Figures/The Cronarchs.md",
     "12 Campaign & Meta/Loremaster Plan.md",
@@ -193,7 +195,6 @@
     "02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks.md",
     "02 Continent & Geography/Provinces/Akashatala - The Auran Heights.md",
     "01 World & Cosmology/Greenora.md",
-    "00 Welcome/Conventions.md",
     "00 Welcome/Home.md",
     "07 Society & Culture/Society and Culture.md",
     "07 Society & Culture/Languages - Primordial.md",
@@ -209,7 +210,6 @@
     "Guardians_of_Celestis.md",
     "Geopolitics.md",
     "Caeden_Weirwell.md",
-    "Clockwork_Cant.md",
     "_archive_v1"
   ]
 }

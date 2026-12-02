@@ -41,7 +41,7 @@ The cult's heretical twist is theological, not operational: they treat a relic a
 1. **It is half-true.** The Sanctity of Motion really is Reversa-worship ([[08 Religion & Ideology/Religion and Ideology#The Sanctity of Motion|Religion and Ideology]]). The state cannot disprove the cult without disproving its own ideology.
 2. **The relics work.** Bottled Faith powers real spells; believers can test their god in a jar.
 3. **The state itself depends on her.** The Everbell's Rite of Prime is rumored Reversa-touched ([[05 Government & Law/The Everbell]]), and the current Hand of Adamantium, **Akasha Suravana**, has begun to hear a "voice" in the Everbell's escapement silence and believes the clock is listening ([[05 Government & Law/The Dial]]) — heresy-adjacent at the very top of the arcane establishment.
-4. **She has acted in living memory.** **Kirin Cedric**, Reversa's demigod daughter, rescued the party *It's About Time* from the 3554 Calamity ([[12 Campaign & Meta/Geopolitics]], [[11 People & Figures/Notable Figures#Kirin Cedric — the Timekeeper of Faarfii|Notable Figures]]) — to believers, proof the goddess moves.
+4. **She has acted in living memory.** **Kirin Cedric**, Reversa's demigod daughter, rescued the party *It's About Time* from the 3554 Calamity ([[Geopolitics]], [[11 People & Figures/Notable Figures#Kirin Cedric — the Timekeeper of Faarfii|Notable Figures]]) — to believers, proof the goddess moves.
 5. **Quiet sympathy.** Many households leave a tap running overnight "just in case," and more than one noble pours a glass into the gutter at midnight "for the one who keeps the time" ⏳ — small heresies the Second-Watch cannot all see.
 
 ## In-world voice
@@ -57,7 +57,7 @@ The cult's heretical twist is theological, not operational: they treat a relic a
 - **Second-Watch Inspector Tollan Mire** — the hunter assigned to the cells; has begun leaving a tap running at his lodgings. Whether he is compromised or converting is unknown. ⏳
 
 ## See also
-[[08 Religion & Ideology/Religion and Ideology]], [[08 Religion & Ideology/Heresies, Death Rites & Superstition]], [[01 World & Cosmology/Greenora]], [[03 Nations & Politics/Horolon]], [[05 Government & Law/The Everbell]], [[05 Government & Law/The Dial]], [[09 Technology & Magic/Artifacts & Relics of Horolon]], [[09 Technology & Magic/Magic System of Horolon]], [[06 Economy & Trade/The High Mint of Milonui]], [[10 Settlements & Locations/Celestis]], [[11 People & Figures/Notable Figures]], [[12 Campaign & Meta/Geopolitics]]
+[[08 Religion & Ideology/Religion and Ideology]], [[08 Religion & Ideology/Heresies, Death Rites & Superstition]], [[01 World & Cosmology/Greenora]], [[03 Nations & Politics/Horolon]], [[05 Government & Law/The Everbell]], [[05 Government & Law/The Dial]], [[09 Technology & Magic/Artifacts & Relics of Horolon]], [[09 Technology & Magic/Magic System of Horolon]], [[06 Economy & Trade/The High Mint of Milonui]], [[10 Settlements & Locations/Celestis]], [[11 People & Figures/Notable Figures]], [[Geopolitics]]
 
 ## Open Questions
 See [[12 Campaign & Meta/Open Questions]] for the master list. Page-specific (⏳): exact size and history of the cells; whether Kirin Cedric's rescue (3554) is publicly known to involve Reversa or only to the DM's notes; what the "voice" in the Everbell actually is (ties to the Everbell judgment question); whether any Dial member beyond Suravana is a knowing sympathizer; the true inventory and location of Bottled Faith stockpiles.

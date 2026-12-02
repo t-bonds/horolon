@@ -76,7 +76,7 @@ Every formal system here has a shadow:
 5. **Technological displacement** — automatons replacing Dregs labor; the Clockwork Labor Union's strike leverage grows.
 
 ## See also
-[[06 Economy & Trade/Currency - The Tick]], [[06 Economy & Trade/The High Mint of Milonui]], [[06 Economy & Trade/Guilds of Horolon]], [[06 Economy & Trade/Trade Routes & Caravans]], [[06 Economy & Trade/Prices & Daily Life]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/The Arteries]], [[12 Campaign & Meta/Geopolitics]]
+[[06 Economy & Trade/Currency - The Tick]], [[06 Economy & Trade/The High Mint of Milonui]], [[06 Economy & Trade/Guilds of Horolon]], [[06 Economy & Trade/Trade Routes & Caravans]], [[06 Economy & Trade/Prices & Daily Life]], [[10 Settlements & Locations/Milonui]], [[10 Settlements & Locations/Mainspring]], [[10 Settlements & Locations/The Arteries]], [[Geopolitics]]
 
 ## Open Questions
 

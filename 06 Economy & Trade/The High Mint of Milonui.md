@@ -7,7 +7,7 @@ Located in [[10 Settlements & Locations/Milonui]] (the fork-city), at the limest
 
 ## Power
 
-At the time of the setting, **the most powerful financial institution in the world**. It doesn't just store gold — it **backs the value of the very water** that flows through [[10 Settlements & Locations/Mainspring]]. Its reserves are pegged to **flow-rate contracts on the [[10 Settlements & Locations/The Arteries|Arteries]]**: Horolonian money is the only water-backed specie on [[01 World & Cosmology/Greenora]]. Foreign powers hold ticks as a reserve currency — [[12 Campaign & Meta/Geopolitics#Tianshou & the licensed-arcanomechanics dependency|Tianshou]], the Yorre Isles, and Deannu'monce all keep Mint reserves.
+At the time of the setting, **the most powerful financial institution in the world**. It doesn't just store gold — it **backs the value of the very water** that flows through [[10 Settlements & Locations/Mainspring]]. Its reserves are pegged to **flow-rate contracts on the [[10 Settlements & Locations/The Arteries|Arteries]]**: Horolonian money is the only water-backed specie on [[01 World & Cosmology/Greenora]]. Foreign powers hold ticks as a reserve currency — [[Geopolitics#Tianshou & the licensed-arcanomechanics dependency|Tianshou]], the Yorre Isles, and Deannu'monce all keep Mint reserves.
 
 ## The Building
 
@@ -58,7 +58,7 @@ The Golden Vault is not invincible — it owes, and its debts are leverage:
 
 1. **Water Bonds to the Cronarchy.** If the Heart-Engine's output declines (a standing rumor — see [[02 Continent & Geography/The Mont and the Spire#The Heart-Engine|the Heart-Engine]]), the bonds lose value and the Mint quietly buys Viteland farms at pennies on the toll. The Cronarch's government is the Mint's largest debtor, which is why "the Gear vs. the Coin" politics matters.
 2. **The Final Bastion reserves** — gold and relics held in trust for **Faarfii**, including Kirin Cedric's personal account. Untouchable; touching them is an act of war against the party's safe haven.
-3. **Frozen Goblopolis assets** — the Mint froze Goblopolis holdings at the start of the [[12 Campaign & Meta/Geopolitics#Goblopolis — the Cold War|cold war]]. It owes that money to a hostile power; if Goblopolis ever calls the debt, the Mint must pay — or repo the collectors.
+3. **Frozen Goblopolis assets** — the Mint froze Goblopolis holdings at the start of the [[Geopolitics#Goblopolis — the Cold War|cold war]]. It owes that money to a hostile power; if Goblopolis ever calls the debt, the Mint must pay — or repo the collectors.
 4. **Soul contracts to Deja** — the Mint literally owes souls (pocket-jars of memories) to the god of memories and the dead. A Mint default on a Deja-pact would be theological as well as financial.
 
 ## Leadership & politics
@@ -82,7 +82,7 @@ The published D&D adventure *Keys to the Golden Vault* is rewritten to Horolon: 
 5. **A defaulting sovereign** — a foreign power nearing default on a massive loan; the Golden Vault is already mobilizing.
 
 ## See also
-[[10 Settlements & Locations/Milonui]], [[06 Economy & Trade/Currency - The Tick]], [[06 Economy & Trade/Economy of Horolon]], [[06 Economy & Trade/Guilds of Horolon]], [[05 Government & Law/The Dial]], [[11 People & Figures/Caeden Weirwell]], [[12 Campaign & Meta/Geopolitics]]
+[[10 Settlements & Locations/Milonui]], [[06 Economy & Trade/Currency - The Tick]], [[06 Economy & Trade/Economy of Horolon]], [[06 Economy & Trade/Guilds of Horolon]], [[05 Government & Law/The Dial]], [[11 People & Figures/Caeden Weirwell]], [[Geopolitics]]
 
 ## Open Questions
 
