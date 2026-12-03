@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f7f803badfe368b7",
+        "id": "95726b32e322c25c",
         "type": "tabs",
         "children": [
           {
-            "id": "9052e934b5ed2f3a",
+            "id": "9e0963092023e13b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/workspace.json",
+                "bFile": ".obsidian/workspace.json",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: workspace.json  (Working Tree)"
             }
           }
         ]
@@ -178,15 +182,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9052e934b5ed2f3a",
+  "active": "9e0963092023e13b",
   "lastOpenFiles": [
-    "_AI_CONTEXT/SUBAGENT_ROSTER.md",
-    "_AI_CONTEXT/STYLE_GUIDE.md",
-    "_AI_CONTEXT/GLOBAL_TODOS.md",
-    "_AI_CONTEXT/PROPOSALS_INDEX.md",
-    "_AI_CONTEXT/AI_INBOX_AND_QA.md",
     "_AI_CONTEXT/AGENT_MANIFESTO.md",
+    "_AI_CONTEXT/PROPOSALS_INDEX.md",
+    "_AI_CONTEXT/STYLE_GUIDE.md",
+    "01 World & Cosmology/Greenora.md",
+    "_AI_CONTEXT/GLOBAL_TODOS.md",
     "_AI_CONTEXT/DELIBERATION_BOARD.md",
+    "_AI_CONTEXT/AI_INBOX_AND_QA.md",
+    "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "_AI_CONTEXT/ARCHIVE_GRAVEYARD.md",
     "01 World & Cosmology/Geopolitics.md",
     "_AI_CONTEXT",
@@ -200,7 +205,6 @@
     "02 Continent & Geography/Provinces/Qahristahn - The Ignan Canyons.md",
     "02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks.md",
     "02 Continent & Geography/Provinces/Akashatala - The Auran Heights.md",
-    "01 World & Cosmology/Greenora.md",
     "00 Welcome/Home.md",
     "07 Society & Culture/Society and Culture.md",
     "07 Society & Culture/Languages - Primordial.md",

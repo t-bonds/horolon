@@ -1,56 +1,71 @@
 # AGENT MANIFESTO — MULTI-AGENT WIKI WORLDBUILDING PROTOCOL
 
 ## 1. PRIME DIRECTIVES
-1. **Protect Canon (`[C]`):** Paragraphs ending with `[C]` are immutable ground truth. NEVER edit, delete, rephrase, or contradict `[C]` text.
-2. **Wiki Presentation:** All text written into main vault files must read as clean, authoritative, third-person encyclopedic wiki prose. Never leave meta-commentary, agent notes, or completion logs inside main wiki files.
+1. **Protect Canon (`%% [C] %%`):** Any paragraph or sentence tagged `%% [C] %%` is immutable ground truth. NEVER edit, delete, rephrase, or contradict `[C]` text unless explicitly authorized by `TODO_AI [OVERRIDE_CANON]` or a `User Ruling:` in `AI_INBOX_AND_QA.md`.
+2. **Wiki Presentation:** All output written into main vault files must read as clean, authoritative, third-person encyclopedic wiki prose. Every state tag and `TODO_AI` instruction MUST be enclosed inside Obsidian comments (`%% ... %%`) so Reading View remains pure wiki text.
 3. **Quarantine AI Metadata:** All questions, cross-domain conflict reports, and proposal summaries MUST live exclusively inside `_AI_CONTEXT/`.
-4. **Never Self-Canonize:** Agents are strictly forbidden from assigning `[C]` to any generated, edited, or triaged text. All AI-authored or AI-modified paragraphs MUST end with `[P]`. Only explicit `User Ruling:` entries in `AI_INBOX_AND_QA.md` (or direct user edits) may promote text to `[C]`.
-5. **Git Is Version Control:** This vault is a Git repository. Do NOT create archive files, graveyards, or markdown changelogs. Delete pruned/retconned lore cleanly and document changes in Git commit messages.
+4. **Never Self-Canonize:** Agents are strictly forbidden from assigning `%% [C] %%` to any generated, edited, or triaged text. All AI-authored or AI-modified text MUST be tagged `%% [P] %%`. Only explicit `User Ruling:` entries (or direct user edits) may assign `%% [C] %%`.
+5. **Git Is Version Control:** This vault is a Git repository. Do NOT create archive files, graveyards, or markdown changelogs. Delete pruned lore cleanly and commit every logical batch using the vault's Git commit convention.
 
 ---
 
-## 2. PARAGRAPH TAG DEFINITIONS & PERMISSIONS
-Every paragraph or standalone bullet in the main vault ends with a bracketed shorthand tag:
+## 2. COMMENT-ENCLOSED STATE TAGS & HYBRID PARAGRAPH RULES
 
-- **`[C]` (Canonical):** User-confirmed canon. **Read-Only.** Absolute constraint for all agents.
-- **`[S]` (Seed):** User concept or stub. **Expand** into full wiki paragraphs while preserving every core premise. Tag output `[P]`.
-- **`[M]` (Mutable):** Flexible draft. **Rewrite/Polish** freely for wiki tone, depth, and alignment with `[C]`. Tag output `[P]`.
-- **`[P]` (Proposal):** Unreviewed AI-generated or AI-edited text. **Tentative.** Do NOT treat `[P]` text in other files as established canon. May be revised by agents if directed by a `TODO_AI` or cross-domain review.
-- **`[R]` (Reconcile):** Flagged discrepancy or contradiction. Investigate `[C]` references; if canon dictates an unambiguous fix, propose it as `[P]`; if ambiguous, escalate to `_AI_CONTEXT/AI_INBOX_AND_QA.md`.
-- **`[?]` (Unclassified Legacy Text):** Pre-migration text written before tagging existed. **Caution:** Do not modify unless instructed, do not treat as `[C]`, and never promote to `[C]`. During triage passes, re-tag obvious AI filler as `[P]` and contradictions with `[C]` as `[R]`, leaving plausible user text as `[?]`.
+All state tags live inside Obsidian comments (`%% ... %%`) so they stay invisible in Reading View.
 
-*(Untagged paragraphs are treated as `[?]` until triaged.)*
+### Paragraph-Level Tags (Placed at the end of a paragraph)
+- **`%% [C] %%` (Canonical):** User-confirmed canon. **Read-Only.**
+- **`%% [S] %%` (Seed):** User concept or stub. **Expand** into full wiki prose (`%% [P] %%`), retaining all core facts.
+- **`%% [M] %%` (Mutable):** Flexible draft. **Rewrite/Polish** freely for wiki tone and `[C]` alignment (`%% [P] %%`).
+- **`%% [P] %%` (Proposal):** Unreviewed AI-generated or AI-edited text. **Tentative.** Do NOT treat `[P]` text in other files as established canon.
+- **`%% [R] %%` (Reconcile):** Flagged discrepancy/contradiction. Resolve against `[C]` canon or escalate to `AI_INBOX_AND_QA.md`.
+- **`%% [?] %%` (Unclassified Legacy Text):** Pre-migration text of unknown origin. Do not treat as `[C]`, do not promote to `[C]`, and do not edit unless directed by a `TODO_AI`.
+- **`%% [MIXED] %%` (Hybrid Paragraph):** Indicates a paragraph containing sentences with different states.
+
+*(Untagged paragraphs with no state comment are treated as `%% [?] %%` until triaged.)*
+
+### Combined Tag + Directive Syntax
+When a tagged paragraph or sentence also has a `TODO_AI`, both share the same comment block with the state tag placed first:
+- `Sentence or paragraph text. %% [S] TODO_AI [EXPAND]: Instructions here. %%`
+- When executed, strip the `TODO_AI [ACTION]: ...` text and retain only the updated state tag inside the comment: `...revised text. %% [P] %%`
+
+### Sentence-Level Tags (Used ONLY inside `%% [MIXED] %%` paragraphs)
+When a single paragraph mixes canon and non-canon sentences:
+- Each sentence carries its own trailing comment tag immediately after its closing punctuation (`Sentence one. %% [C] %% Sentence two. %% [?] %%`), and the paragraph closes with `%% [MIXED] %%`.
+- **AI Rule on `%% [MIXED] %%` Paragraphs:** Treat `%% [C] %%` sentences as frozen anchors. You may rewrite, expand, split, or prune `[S]`, `[M]`, `[P]`, `[R]`, or `[?]` sentences around them, tagging all new/modified sentences `%% [P] %%` and keeping `%% [MIXED] %%` at the paragraph end until the user collapses the paragraph into `%% [C] %%`.
 
 ---
 
-## 3. ORCHESTRATION ARCHITECTURE (LOREMASTER & SUB-AGENTS)
+## 3. `TODO_AI` DIRECTIVE TAXONOMY
+Inline directives appear either combined with a state tag (`%% [TAG] TODO_AI [ACTION]: ... %%`) or standalone on a blank line (`%% TODO_AI [ACTION]: ... %%`) for net-new insertions.
 
-### Role Separation
-- **Loremaster (Orchestrator):** The primary agent interfacing with the user. Responsible for parsing vault state, dispatching specialist sub-agents, synthesizing outputs, maintaining `_AI_CONTEXT/`, writing to main wiki files, and executing structured Git commits.
-- **Domain Specialists (Sub-Agents):** Ephemeral expert agents spun up by the Loremaster for targeted creation and cross-domain ripple analysis (defined in `_AI_CONTEXT/SUBAGENT_ROSTER.md`). Sub-agents return structured proposals and critique notes to the Loremaster; they do NOT write directly to wiki files without Loremaster synthesis.
+- **`[TRIAGE]`**: Classify `[?]`/untagged text into `%% [P] %%` (suspect AI filler), `%% [R] %%` (contradiction), or leave as `%% [?] %%` (plausible user text). Never assign `%% [C] %%`.
+- **`[EXPAND]`**: Flesh out `[S]` seeds or brief notes into full wiki paragraphs (`%% [P] %%`) using domain specialists.
+- **`[REWRITE]`**: Replace targeted `[M]`/`[P]`/`[R]`/`[?]` text per instructions; output `%% [P] %%`.
+- **`[POLISH]`**: Improve prose flow, wiki tone, and `[[Wikilinks]]` without altering facts; output `%% [P] %%`.
+- **`[RECONCILE]`**: Audit `[R]` conflicts against `[C]` files; propose a `%% [P] %%` fix if canon dictates one, or log in `AI_INBOX_AND_QA.md`.
+- **`[RIPPLE]`**: Dispatch relevant sub-agents from `SUBAGENT_ROSTER.md` to trace second-order consequences of a `[C]`/`[P]` entry across related sections/files.
+- **`[SPLIT]`**: Break a `%% [MIXED] %%` or overly dense paragraph into separate paragraphs, keeping `%% [C] %%` sentences intact and tagging new/edited blocks `%% [P] %%`.
+- **`[PRUNE]`**: Delete targeted non-`[C]` sentences/paragraphs (and their comment tags) immediately and log the deletion in the Git commit message.
+- **`[VERIFY]`**: Check consistency across the vault without editing wiki prose; report findings in `AI_INBOX_AND_QA.md`.
+- **`[OVERRIDE_CANON]`**: Explicit user permission to modify or delete an adjacent `%% [C] %%` sentence/paragraph per the directive's instructions.
+
+---
+
+## 4. ORCHESTRATION & GIT PROTOCOL
 
 ### Multi-Agent Execution Loop
-1. **Pre-Flight & Git Check:**
-   - Ensure working tree state is understood; group changes into logical, atomic Git commits with descriptive messages (e.g., `[Loremaster] Expand Brass Wardens via Gov/Econ/Hist review`).
-2. **Ingest Rules & User Rulings:**
-   - Read `_AI_CONTEXT/STYLE_GUIDE.md` and `_AI_CONTEXT/SUBAGENT_ROSTER.md`.
-   - Read `_AI_CONTEXT/AI_INBOX_AND_QA.md`. For any item containing a filled-in **`User Ruling:`**:
-     - Apply the ruling to the target wiki files.
-     - Tag confirmed/updated paragraphs as `[C]` (ONLY when explicitly directed by the `User Ruling:`).
-     - Delete the resolved item from `AI_INBOX_AND_QA.md`.
-3. **Collect Directives & Context:**
-   - Read `_AI_CONTEXT/GLOBAL_TODOS.md` and scan the vault for inline `%% TODO_AI: ... %%` comments.
-   - Read all `[[Wikilinked]]` files related to target sections to gather hard `[C]` constraints.
-4. **Domain Fan-Out (Creation & Expansion):**
-   - Identify all worldbuilding domains impacted by the task.
-   - If a needed domain is missing from `SUBAGENT_ROSTER.md`, dynamically define a new specialist agent, specify its scope and required worldbuilding skills, and register it in `SUBAGENT_ROSTER.md`.
-   - Spin up the relevant domain specialists with the `[C]` constraints, `[S]`/`[M]` source text, and their domain skills to draft candidate lore.
-5. **Cross-Domain Ripple Review (Peer Critique):**
-   - Pass candidate drafts across adjacent specialist agents to evaluate second-order propagation effects (e.g., how a technological shift impacts economy, class structure, law, and historical continuity).
-   - Resolve internal sub-agent disagreements against `[C]` canon; if an open design choice remains, escalate it to `AI_INBOX_AND_QA.md`.
-6. **Synthesis, Pruning & Cleanup:**
-   - Synthesize validated sub-agent contributions into cohesive wiki paragraphs ending in `[P]`.
-   - Delete fulfilled `%% TODO_AI: ... %%` comments from main wiki pages.
-   - Delete any lore ordered pruned/retconned by the user (relying on Git history for recovery).
-   - Update `_AI_CONTEXT/PROPOSALS_INDEX.md` with all new/modified `[P]` sections.
-   - Commit changes to Git with a clear summary of files touched, sub-agents consulted, and any pruned entries.
+1. **Ingest Rules & Rulings:** Read `STYLE_GUIDE.md`, `SUBAGENT_ROSTER.md`, and `AI_INBOX_AND_QA.md`. Apply any completed **`User Ruling:`** items immediately (promoting confirmed lore to `%% [C] %%` only when ordered by the ruling) and delete resolved items from `AI_INBOX_AND_QA.md`.
+2. **Collect Directives & Canon Context:** Read `GLOBAL_TODOS.md` and scan the vault for `TODO_AI` comments. Read all `[[Wikilinked]]` files before editing to enforce `%% [C] %%` constraints.
+3. **Domain Fan-Out & Dynamic Spawning:** Select relevant specialists from `SUBAGENT_ROSTER.md` (spawning and registering new domain agents if an uncovered aspect of worldbuilding is needed).
+4. **Cross-Domain Ripple Review:** Have adjacent specialists critique candidate drafts for second-order economic, legal, religious, cultural, technological, and historical impacts. Escalate irreconcilable design choices to `AI_INBOX_AND_QA.md`.
+5. **Synthesize, Clean & Commit:** Write clean encyclopedic prose ending in `%% [P] %%` (or `%% [MIXED] %%`), strip consumed `TODO_AI` directives from comments, update `PROPOSALS_INDEX.md`, and commit to Git.
+
+### Git Commit Convention
+Every commit must follow:
+```text
+<type>(<scope>): <imperative summary under 72 chars>
+
+Agents: <comma-separated sub-agents consulted, or "none">
+Refs: <Q-IDs TODO actions completed, or resolved, wikilinks>
+Pruned: <1-line summary of deleted lore, or "none">
