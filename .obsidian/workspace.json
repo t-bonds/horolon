@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "95726b32e322c25c",
+        "id": "ea8f2dd4780ae351",
         "type": "tabs",
         "children": [
           {
-            "id": "9e0963092023e13b",
+            "id": "873add1fb5635249",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "01 World & Cosmology/Greenora.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Greenora"
             }
           }
         ]
@@ -182,15 +182,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9e0963092023e13b",
+  "active": "873add1fb5635249",
   "lastOpenFiles": [
     "_AI_CONTEXT/AGENT_MANIFESTO.md",
+    "_AI_CONTEXT/META_DESIGN.md",
     "_AI_CONTEXT/PROPOSALS_INDEX.md",
-    "_AI_CONTEXT/STYLE_GUIDE.md",
     "01 World & Cosmology/Greenora.md",
-    "_AI_CONTEXT/GLOBAL_TODOS.md",
     "_AI_CONTEXT/DELIBERATION_BOARD.md",
     "_AI_CONTEXT/AI_INBOX_AND_QA.md",
+    "_AI_CONTEXT/GLOBAL_TODOS.md",
+    "_AI_CONTEXT/STYLE_GUIDE.md",
     "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "_AI_CONTEXT/ARCHIVE_GRAVEYARD.md",
     "01 World & Cosmology/Geopolitics.md",
@@ -210,7 +211,6 @@
     "07 Society & Culture/Languages - Primordial.md",
     "Milonui.md",
     "Approvals_Pending.md",
-    "World_Greenora.md",
     "_archive_v1"
   ]
 }

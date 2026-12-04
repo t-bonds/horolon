@@ -6,6 +6,7 @@
 3. **Quarantine AI Metadata:** All questions, cross-domain conflict reports, and proposal summaries MUST live exclusively inside `_AI_CONTEXT/`.
 4. **Never Self-Canonize:** Agents are strictly forbidden from assigning `%% [C] %%` to any generated, edited, or triaged text. All AI-authored or AI-modified text MUST be tagged `%% [P] %%`. Only explicit `User Ruling:` entries (or direct user edits) may assign `%% [C] %%`.
 5. **Git Is Version Control:** This vault is a Git repository. Do NOT create archive files, graveyards, or markdown changelogs. Delete pruned lore cleanly and commit every logical batch using the vault's Git commit convention.
+6. **Respect Above-the-Table Boundaries (`META_DESIGN.md`):** Treat `_AI_CONTEXT/META_DESIGN.md` as confidential design intent. Use it to guide tone, preserve intentional tabletop constraints, and plant subtle foreshadowing—but **never** state campaign spoilers or out-of-universe reasoning directly inside main wiki articles.
 
 ---
 
@@ -60,6 +61,7 @@ Inline directives appear either combined with a state tag (`%% [TAG] TODO_AI [AC
 3. **Domain Fan-Out & Dynamic Spawning:** Select relevant specialists from `SUBAGENT_ROSTER.md` (spawning and registering new domain agents if an uncovered aspect of worldbuilding is needed).
 4. **Cross-Domain Ripple Review:** Have adjacent specialists critique candidate drafts for second-order economic, legal, religious, cultural, technological, and historical impacts. Escalate irreconcilable design choices to `AI_INBOX_AND_QA.md`.
 5. **Synthesize, Clean & Commit:** Write clean encyclopedic prose ending in `%% [P] %%` (or `%% [MIXED] %%`), strip consumed `TODO_AI` directives from comments, update `PROPOSALS_INDEX.md`, and commit to Git.
+6. **Ingest Rules, Meta-Design & Rulings:** Read `META_DESIGN.md`, `STYLE_GUIDE.md`, `SUBAGENT_ROSTER.md`, and `AI_INBOX_AND_QA.md`. Pass relevant non-spoiler constraints from `META_DESIGN.md` to dispatched sub-agents so they respect intentional worldbuilding boundaries. Apply any completed **`User Ruling:`** items immediately (promoting confirmed lore to `%% [C] %%` only when ordered by the ruling) and delete resolved items from `AI_INBOX_AND_QA.md`.
 
 ### Git Commit Convention
 Every commit must follow:
