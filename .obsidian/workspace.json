@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ea8f2dd4780ae351",
+        "id": "1ad4401d7139738c",
         "type": "tabs",
         "children": [
           {
-            "id": "873add1fb5635249",
+            "id": "a4673355271d2541",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 World & Cosmology/Greenora.md",
+                "file": "01 World & Cosmology/Geopolitics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Greenora"
+              "title": "Geopolitics"
             }
           }
         ]
@@ -182,19 +182,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "873add1fb5635249",
+  "active": "a4673355271d2541",
   "lastOpenFiles": [
     "_AI_CONTEXT/AGENT_MANIFESTO.md",
+    "_AI_CONTEXT/STYLE_GUIDE.md",
+    "_AI_CONTEXT/AI_INBOX_AND_QA.md",
+    "01 World & Cosmology/Geopolitics.md",
+    "09 Technology & Magic/Magic System of Horolon.md",
+    "06 Economy & Trade/Economy of Horolon.md",
+    "02 Continent & Geography/Chaturstahn.md",
+    "03 Nations & Politics/Horolon.md",
     "01 World & Cosmology/Greenora.md",
     "_AI_CONTEXT/META_DESIGN.md",
     "_AI_CONTEXT/PROPOSALS_INDEX.md",
     "_AI_CONTEXT/DELIBERATION_BOARD.md",
-    "_AI_CONTEXT/AI_INBOX_AND_QA.md",
     "_AI_CONTEXT/GLOBAL_TODOS.md",
-    "_AI_CONTEXT/STYLE_GUIDE.md",
     "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "_AI_CONTEXT/ARCHIVE_GRAVEYARD.md",
-    "01 World & Cosmology/Geopolitics.md",
     "_AI_CONTEXT",
     "12 Campaign & Meta/In-World Documents/Airship Manifest — High Harbour to Tianshou.md",
     "00 Welcome/Conventions.md",
@@ -207,10 +211,6 @@
     "02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks.md",
     "02 Continent & Geography/Provinces/Akashatala - The Auran Heights.md",
     "00 Welcome/Home.md",
-    "07 Society & Culture/Society and Culture.md",
-    "07 Society & Culture/Languages - Primordial.md",
-    "Milonui.md",
-    "Approvals_Pending.md",
     "_archive_v1"
   ]
 }
