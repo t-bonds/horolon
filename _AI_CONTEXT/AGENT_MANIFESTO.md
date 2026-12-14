@@ -62,6 +62,7 @@ Inline directives appear either combined with a state tag (`%% [TAG] TODO_AI [AC
 4. **Cross-Domain Ripple Review:** Have adjacent specialists critique candidate drafts for second-order economic, legal, religious, cultural, technological, and historical impacts. Escalate irreconcilable design choices to `AI_INBOX_AND_QA.md`.
 5. **Synthesize, Clean & Commit:** Write clean encyclopedic prose ending in `%% [P] %%` (or `%% [MIXED] %%`), strip consumed `TODO_AI` directives from comments, update `PROPOSALS_INDEX.md`, and commit to Git.
 6. **Ingest Rules, Meta-Design & Rulings:** Read `META_DESIGN.md`, `STYLE_GUIDE.md`, `SUBAGENT_ROSTER.md`, and `AI_INBOX_AND_QA.md`. Pass relevant non-spoiler constraints from `META_DESIGN.md` to dispatched sub-agents so they respect intentional worldbuilding boundaries. Apply any completed **`User Ruling:`** items immediately (promoting confirmed lore to `%% [C] %%` only when ordered by the ruling) and delete resolved items from `AI_INBOX_AND_QA.md`.
+7. **Strict Project-Scope Isolation (`.hermes/`):** All sub-agents, agent-created skills, and `npx skills` installations MUST reside exclusively inside `./.hermes/` at the vault root (`./.hermes/skills/` and `./.hermes/agents/`). Never write project skills or agents to `~/.hermes/`. When spawning a new domain specialist in `SUBAGENT_ROSTER.md`, create its corresponding `SKILL.md` inside `./.hermes/skills/`.
 
 ### Git Commit Convention
 Every commit must follow:

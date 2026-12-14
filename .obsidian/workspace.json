@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "1ad4401d7139738c",
+        "id": "e4b06b04a8bf24a4",
         "type": "tabs",
         "children": [
           {
-            "id": "a4673355271d2541",
+            "id": "473e340382c381e6",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
+                "aFile": "_AI_CONTEXT/AGENT_MANIFESTO.md",
+                "bFile": "_AI_CONTEXT/AGENT_MANIFESTO.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "title": "Diff: AGENT_MANIFESTO  (Working Tree)"
             }
           }
         ]
@@ -182,12 +182,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a4673355271d2541",
+  "active": "473e340382c381e6",
   "lastOpenFiles": [
+    "_AI_CONTEXT/AGENT_MANIFESTO.md",
     "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "New folder",
     "01 World & Cosmology/Geopolitics.md",
-    "_AI_CONTEXT/AGENT_MANIFESTO.md",
     "_AI_CONTEXT/STYLE_GUIDE.md",
     "_AI_CONTEXT/AI_INBOX_AND_QA.md",
     "09 Technology & Magic/Magic System of Horolon.md",
