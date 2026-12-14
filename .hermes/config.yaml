@@ -1,0 +1,4 @@
+skills:
+  create_dir: ./.hermes/skills
+  external_dirs:
+    - ./.hermes/skills
