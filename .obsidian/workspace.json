@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 World & Cosmology/Geopolitics.md",
+                "file": "_AI_CONTEXT/SUBAGENT_ROSTER.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Geopolitics"
+              "title": "SUBAGENT_ROSTER"
             }
           }
         ]
@@ -184,10 +184,10 @@
   },
   "active": "a4673355271d2541",
   "lastOpenFiles": [
+    "01 World & Cosmology/Geopolitics.md",
     "_AI_CONTEXT/AGENT_MANIFESTO.md",
     "_AI_CONTEXT/STYLE_GUIDE.md",
     "_AI_CONTEXT/AI_INBOX_AND_QA.md",
-    "01 World & Cosmology/Geopolitics.md",
     "09 Technology & Magic/Magic System of Horolon.md",
     "06 Economy & Trade/Economy of Horolon.md",
     "02 Continent & Geography/Chaturstahn.md",

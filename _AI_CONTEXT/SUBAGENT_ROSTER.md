@@ -3,7 +3,16 @@
 > **Loremaster Directive:** Spin up only the specialists directly relevant to the active task, plus adjacent specialists needed for cross-domain ripple review. If a task touches an unrepresented domain (e.g., `agent:maritime`, `agent:linguistics`, `agent:underworld`), **append a new specialist entry below** before dispatching it.
 
 ---
+## Execution & Synthesis Tier (High-Throughput Local Model)
 
+### 0. Vault Scribe & File Operator (`agent:scribe`)
+- **Model Binding:** Nemotron Ultra (local/self-hosted high-throughput endpoint)
+- **Skill Binding:** `wiki-prose-synthesis`, `markdown-tag-surgery`
+- **Mandate:**
+  - Receives approved, structured bullet briefs from the Loremaster after cross-domain review.
+  - Reads full target Markdown files and synthesizes briefs into encyclopedic wiki prose matching `STYLE_GUIDE.md`.
+  - Executes mechanical tag updates (`%% [P] %%`, `%% [MIXED] %%`), strips consumed `TODO_AI` comments, updates `PROPOSALS_INDEX.md`, and executes bulk `%% [TRIAGE] %%` / `%% [POLISH] %%` passes.
+  - **Hard Constraint:** Must preserve all `%% [C] %%` sentences and paragraphs byte-for-byte identical; all modified files are verified via `git diff` before commit.
 ## Core Specialist Agents
 
 ### 1. Religion, Theology & Cosmology Agent (`agent:religion`)
