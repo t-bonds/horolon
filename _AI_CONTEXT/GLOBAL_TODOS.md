@@ -7,3 +7,4 @@
 - [ ] **[MULTI_AGENT_BUILD]** Flesh out the mercantile governance of `[[Port_Vesper]]` using `agent:economics`, `agent:government`, `agent:nobility_factions`, and `agent:culture` (plus `agent:maritime` if needed).
 ---
 ## Active Tasks
+- [ ] **[POLISH]** For ALL entries, including Canonical, perform a rewrite in a prose more consistent with a lore bible wiki. This is to fix user written "rough draft" concepts as well as the stilted writing style of the less creative AI entries.

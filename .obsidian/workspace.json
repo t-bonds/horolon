@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_AI_CONTEXT/AGENT_MANIFESTO.md",
+                "file": "_AI_CONTEXT/GLOBAL_TODOS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AGENT_MANIFESTO"
+              "title": "GLOBAL_TODOS"
             }
           }
         ]
@@ -184,11 +184,11 @@
   },
   "active": "94d1429816d9310d",
   "lastOpenFiles": [
+    "_AI_CONTEXT/AGENT_MANIFESTO.md",
     "_AI_CONTEXT/META_DESIGN.md",
     "_AI_CONTEXT/DELIBERATION_BOARD.md",
     "_AI_CONTEXT/STYLE_GUIDE.md",
     "02 Continent & Geography/Chaturstahn.md",
-    "_AI_CONTEXT/AGENT_MANIFESTO.md",
     "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "New folder",
     "01 World & Cosmology/Geopolitics.md",
