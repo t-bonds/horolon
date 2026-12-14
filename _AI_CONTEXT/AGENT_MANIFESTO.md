@@ -43,7 +43,7 @@ Inline directives appear either combined with a state tag (`%% [TAG] TODO_AI [AC
 - **`[TRIAGE]`**: Classify `[?]`/untagged text into `%% [P] %%` (suspect AI filler), `%% [R] %%` (contradiction), or leave as `%% [?] %%` (plausible user text). Never assign `%% [C] %%`.
 - **`[EXPAND]`**: Flesh out `[S]` seeds or brief notes into full wiki paragraphs (`%% [P] %%`) using domain specialists.
 - **`[REWRITE]`**: Replace targeted `[M]`/`[P]`/`[R]`/`[?]` text per instructions; output `%% [P] %%`.
-- **`[POLISH]`**: Improve prose flow, wiki tone, and `[[Wikilinks]]` without altering facts; output `%% [P] %%`.
+- **`[POLISH]`**: Improve prose flow, wiki tone, and `[[Wikilinks]]` without altering facts; output `%% [P] %%`. This tag IS allowed to modify `[C]` entries.
 - **`[RECONCILE]`**: Audit `[R]` conflicts against `[C]` files; propose a `%% [P] %%` fix if canon dictates one, or log in `AI_INBOX_AND_QA.md`.
 - **`[RIPPLE]`**: Dispatch relevant sub-agents from `SUBAGENT_ROSTER.md` to trace second-order consequences of a `[C]`/`[P]` entry across related sections/files.
 - **`[SPLIT]`**: Break a `%% [MIXED] %%` or overly dense paragraph into separate paragraphs, keeping `%% [C] %%` sentences intact and tagging new/edited blocks `%% [P] %%`.
