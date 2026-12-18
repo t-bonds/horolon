@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "be70fd9f82344d98",
+        "id": "edadeaa304c2ebb7",
         "type": "tabs",
         "children": [
           {
-            "id": "3da517b7d4fc2ada",
+            "id": "d5a1e2cd0e712dad",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -182,22 +182,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3da517b7d4fc2ada",
+  "active": "d5a1e2cd0e712dad",
   "lastOpenFiles": [
-    "01 World & Cosmology/Greenora.md",
-    "_AI_CONTEXT/AGENT_MANIFESTO.md",
-    "01 World & Cosmology/Geopolitics.md",
+    "02 Continent & Geography/The Silver Stairs.md",
+    "02 Continent & Geography/Geography of Chaturstahn.md",
+    "02 Continent & Geography/Chaturstahn.md",
+    "02 Continent & Geography/The Mont and the Spire.md",
+    "Continent.jpg",
+    "10 Settlements & Locations/The Vayudhara.md",
     "_AI_CONTEXT/GLOBAL_TODOS.md",
+    "_AI_CONTEXT/AGENT_MANIFESTO.md",
+    "03 Nations & Politics/Horolon.md",
+    "01 World & Cosmology/Greenora.md",
+    "01 World & Cosmology/Geopolitics.md",
     "_AI_CONTEXT/META_DESIGN.md",
     "_AI_CONTEXT/DELIBERATION_BOARD.md",
     "_AI_CONTEXT/STYLE_GUIDE.md",
-    "02 Continent & Geography/Chaturstahn.md",
     "_AI_CONTEXT/SUBAGENT_ROSTER.md",
     "New folder",
     "_AI_CONTEXT/AI_INBOX_AND_QA.md",
     "09 Technology & Magic/Magic System of Horolon.md",
     "06 Economy & Trade/Economy of Horolon.md",
-    "03 Nations & Politics/Horolon.md",
     "_AI_CONTEXT/PROPOSALS_INDEX.md",
     "_AI_CONTEXT/ARCHIVE_GRAVEYARD.md",
     "_AI_CONTEXT",
@@ -208,9 +213,6 @@
     "12 Campaign & Meta/Loremaster Plan.md",
     "12 Campaign & Meta/Open Questions.md",
     "12 Campaign & Meta/Approvals Pending.md",
-    "02 Continent & Geography/Provinces/Qahristahn - The Ignan Canyons.md",
-    "02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks.md",
-    "02 Continent & Geography/Provinces/Akashatala - The Auran Heights.md",
     "_archive_v1"
   ]
 }

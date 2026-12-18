@@ -1,43 +1,46 @@
 # Continent: Chaturstahn
 
-> **Status**: Active Development
-> **Provenance**: Archive-derived (prior-run page; DM-approved items folded in — see [[12 Campaign & Meta/Approvals Pending]]). P1 loremaster additions are marked ⏳ and logged there (P1 batch, cards `t_3c108366` + `t_8404ec61`).
+> **Chaturstahn** (Primordial, amalgam of the four dialects) — literally *"Land of Four"* / "Place of Four Peoples." The ancient name of the continent. In the modern era the name **Horolon** (the nation) is used for both country and continent (see [[Horolon]]). %% [S] %%
 
-> **Chaturstahn** (Primordial, amalgam of the four dialects) — literally *"Land of Four"* / "Place of Four Peoples." The ancient name of the continent. In the modern era the name **Horolon** (the nation) is used for both country and continent (see [[03 Nations & Politics/Horolon]]).
+%%TODO_AI [REWRITE]: Chaturstahn is a placeholder name. Propose additional potential names for the continent. Translation of this name in Primordial should be something like "Land of Four", "Place of Four Peoples", "Continent of Four Nations", "Island of Four Kingdoms", etc. Use the [[Languages - Primordial]] section for reference. %%
 
 ## Overview
-Chaturstahn is a vast island continent shaped roughly like **Madagascar** — a teardrop with a broad north and a tapering southern "tail." It spans approximately **226,000 square miles**, **1,000 miles** north-to-south, and up to **354 miles** at its widest.
+Chaturstahn is a vast island continent shaped roughly like **Madagascar** — a teardrop with a broad north and a tapering southern "tail." It spans approximately **226,000 square miles**, **1,000 miles** north-to-south, and up to **354 miles** at its widest. %% [C] TODO_AI [REWRITE]: The information itself is canon, but avoid using references to real world locations like "Madagascar" in the wiki. %%
 
-- Walking the full length at 24 miles/day takes ~**42 days**.
-- By river and aqueduct at 120 miles/day, ~**8 days**.
+- Walking the full length at 24 miles/day takes ~**42 days**. %% [C] %%
+- By river and aqueduct at 120 miles/day, ~**8 days**. %% [C] %%
 
-The continent's defining feature is its **eastern wall**: an old mountain range (the **Spear**, in old texts) that runs the entire eastern coastline and creates a **rain shadow** over everything west of it — the root cause of the central desert and, after Celestis's fall, of [[04 History & Timeline/History of Chaturstahn|the Withering]] (see "The Rain Shadow & the Withering" below).
+The continent's defining feature is its **eastern wall**: an old mountain range (the **Spear**, in old texts) that runs the entire eastern coastline and creates a **rain shadow** over everything west of it — the root cause of the central desert and, after Celestis's fall, of [[04 History & Timeline/History of Chaturstahn|the Withering]] (see "The Rain Shadow & the Withering" below). %% TODO_AI [RECONCILE]: Geographical information is technically correct. But "eastern wall", "The Spear", and "The Withering" are placeholder names. Propose new potential names. The Rain Shadow effect is not the root cause of the Withering, but is considered by scholars to be a contributing factor to the Withering, but the root cause is unknown. %%
 
 ## The Four Portals & the Genasi
-From **Year 0**, four portals opened from the Elemental Planes onto Chaturstahn, flooding the land with elemental energy and transforming the native humans into the first **Genasi** (see [[07 Society & Culture/Species of Chaturstahn]]). Each portal anchored a culture, a kingdom, and a territory — together covering the whole continent. Whether the portals still leak energy today is unknown (see Open Questions).
+From **Year 0**, four portals opened from the Elemental Planes onto Chaturstahn, flooding the land with elemental energy and transforming the native humans into the first **Genasi** (see [[07 Society & Culture/Species of Chaturstahn]]). Each portal anchored a culture, a kingdom, and a territory — together covering the whole continent. %% [C] %%
 
-| Portal | Plane | Location | Culture / Dialect | Territory (Common name) |
-|---|---|---|---|---|
-| Water | Plane of Water | Underwater in a bay on the **southern coast** | [[07 Society & Culture/Languages - Primordial#The Four Dialects|Aquan]] | [[02 Continent & Geography/Provinces/Waimoku - The Vitelands|Vitelands]] |
-| Fire | Plane of Fire | Southeast mountains, forming a **volcano** | [[07 Society & Culture/Languages - Primordial#The Four Dialects|Ignan]] | [[02 Continent & Geography/Provinces/Qahristahn - The Ignan Canyons]] |
-| Earth | Plane of Earth | Heart of the **oldest mountain** | [[07 Society & Culture/Languages - Primordial#The Four Dialects|Terran]] | [[02 Continent & Geography/Provinces/Dohrgard - The Terran Peaks]] |
-| Air | Plane of Air | High above the **tallest peak**, northern tip | [[07 Society & Culture/Languages - Primordial#The Four Dialects|Auran]] | [[02 Continent & Geography/Provinces/Akashatala - The Auran Heights]] |
+%% TODO_AI [POLISH]: The following is additional canonical information to be included: 
 
+The portal to the Plane of Water formed underwater in a bay on the Emerald Coast. This formed the Water Genasi and the Aquan culture. The portal to the Plane of Fire formed in the eastern mountain range, far to the south. The portal turned this section of the range volcanic, with the portal found within the large central volcano. This created the Fire Genasi and the Ignan culture. The portal to the Plane of Earth is still within the eastern mountains, but more to the north (maybe 2/3 from the southernmost point of the mountains). The mountains here are vast and large, representing old mountains. The portal is found inside the deepest caves of the largest mountain. This formed the Earth Genasi and the Terran culture. The portal to the Plane of Air is located in the far northern mountains. These mountains are much taller and steeper than the others (more of a Himalayan feel than standard mountain ranges). The portal is located high in the sky above the tallest peak. This created the Air Genasi and the Auran culture. %%
 ## Regions, Climate & Ecology
-The continent divides into six ecological regions — the four portal territories plus the central **Thirstlands** and the far-north **Rimeshield**. (The two old gazetteer zones "the Shield" and "the Interior" are being replaced by the proposed Common names **the Rimeshield** and **the Thirstlands** ⏳ — see [[02 Continent & Geography/Geography of Chaturstahn#Regions|Geography of Chaturstahn]] and [[12 Campaign & Meta/Approvals Pending]].)
+The continent divides into six ecological regions — the four portal territories plus the central **Thirstlands** and the far-north **Rimeshield**. See [[Geography of Chaturstahn]]] %% [S] TODO_AI [REWRITE]: The geographical regions may not necessarily line up with the territorial borders. Include several proposals for geographical and ecological areas depending on the geography. Thirstlands and Rimeshield are proposed names for proposed regions. Propose new names and or discard depending on need or more/less region creation. %% 
+
+%% Attached is an image of the continent's shape. This image is canon. 
+![[Continent.jpg]]
+
+Images will follow this one with handwritten notes detailing specific information on geography, borders, etc.
+%%
 
 ### The Vitelands (south) — Waimoku
-A large, fertile **plateau** with Mediterranean-like geography, ending at sea along the **Emerald Coast**. A sheer ~2,000-ft **Escarpment** drops from the desert plateau down to it; the western coast rises gradually via **the Incline**, terraced with vineyards and citrus groves.
-- **Climate/weather:** plentiful rainfall — shielded by the Escarpment and the Spear; wet **The Pale**, dry **The Fresh**; mild year-round (roughly 55–85°F ⏳). Salt spray on the Emerald Coast; the roar of the [[02 Continent & Geography/The Silver Stairs]] audible for miles inland.
-- **What grows:** grapes, citrus, olives ⏳, mulberry (for Malaloko's silks), dye plants (Naluwaile), salt beds along the shore. The plateau is Horolon's breadbasket.
-- **What hunts:** fisherfolk and gulls; on the Incline, terraced-goat herds ⏳. The sea gives shoaling fish, shellfish, and the occasional leviathan-wake that grounds boats ⏳.
-- **First impression:** salt spray and green — citrus blossom on the Incline, hot stone radiating off the Escarpment, and the Silver Stairs' roar always somewhere in the air.
-- **Culture note:** always Aquan territory; "old money" heartland.
+A large, fertile **plateau** with Mediterranean-like geography, ending at sea along the **Emerald Coast**. A sheer ~2,000-ft **Escarpment** drops from the plateau down to the desert; the western coast rises gradually via **the Incline**, terraced with vineyards and citrus groves.
+- **Climate/weather:** plentiful rainfall — shielded by the Escarpment and the Spear; wet **The Pale**, dry **The Fresh**; mild year-round (roughly 55–85°F ⏳). Salt spray on the Emerald Coast; the roar of the [[The Silver Stairs]] audible for miles inland. %% [P] %%
+- **What grows:** grapes, citrus, olives, mulberry (for Malaloko's silks), dye plants (Naluwaile), salt beds along the shore. The plateau is Horolon's breadbasket. %% [P] %%
+- **What hunts:** fisherfolk and gulls; on the Incline, terraced-goat herds. The sea gives shoaling fish, shellfish, and the occasional leviathan-wake that grounds boats. %% [P] %%
+- **First impression:** salt spray and green — citrus blossom on the Incline, hot stone radiating off the Escarpment, and the Silver Stairs' roar always somewhere in the air. %% [P] %%
+- **Culture note:** always Aquan territory; "old money" heartland. %% [C] %%
+
+%% TODO_AI [REWRITE]: Waimoku is a placeholder name derived from Aquan language convention, you may propose additional potential names fitting the language. Escarpment and the Incline are placeholder AI Proposed names, propose additional names. The Emerald Coast is a loosely canon name, but I am open to additional proposed names. The Vitelands is the name of the elevated plateau. As of writing this, The Vitelands are the only canon name for a geographical area. %%
 
 ### The Terran Peaks (east) — Dohrgard, "the Spear"
-The entire eastern coastline is an old, eroded **mountain range** of rock formations — the eastern "wall" of the continent — rich in ore, gems, and stone. The Earth portal sits in the heart of its oldest mountain. The range turns **sheer and steep** toward the northern tip.
-- **Climate/weather:** high peaks are alpine to glacial, below freezing much of **The Settle Down**; **Aggregos** is the only settlement on the continent with regular snowfall ⏳. Avalanches and rockfall are the Spear's true tolls.
-- **What grows:** pine and lichen below the treeline ⏳; almost nothing above it.
+The entire eastern coastline is an old, eroded **mountain range** of rock formations — the eastern "wall" of the continent — rich in ore, gems, and stone. The Earth portal sits in the heart of its oldest mountain. The range turns **sheer and steep** toward the northern tip. %% [C] %%
+- **Climate/weather:** high peaks are alpine to glacial, below freezing much of **The Settle Down**; **Aggregos** is the only settlement on the continent with regular snowfall ⏳. Avalanches and rockfall are the Spear's true tolls. %% [P %%]
+- **What grows:** pine and lichen below the treeline ⏳; almost nothing above it. %% [P] %% 
 - **What hunts:** mountain goats ⏳; deep in the roots, things that do not need light ⏳ (Grundsted's vault-settlement knows them best).
 - **First impression:** cold and thin air that turns every climb into a negotiation, the mineral smell of fresh-cut stone, and at night the wind coming off the glaciers ⏳.
 
@@ -82,12 +85,12 @@ This is the continent's great wound, and it is a *chain*, not a single event:
 **What people believe about the chain (none of it verified ⏳):** Aquan grandmothers blame Celestis's hubris — "the White City angered the sky"; Ignan smiths swear the portals sealed themselves the day Celestis fell; Cronarchy historians argue the rain shadow was *always* going to win, and the pre-2424 green was the anomaly. The cause of the Fall (2424) remains an open mystery — Open Question 9, [[04 History & Timeline/History of Chaturstahn]].
 
 ## Travel & Hazards
-| Mode | Speed | Notes |
-|---|---|---|
-| On foot | 24 mi/day (8 hrs) → ~42 days end-to-end | Desert legs need water planning; travel in the Heated Days is dangerous ⏳ |
-| Artery canal / river | 120 mi/day → ~8 days end-to-end | Water-galleons for cargo; express hydrofoils carry passengers and mail Mont↔Milonui in ~8 hrs ⏳ |
-| Off-network (desert) | sand-skimmers (pressurized-air ground effect) ⏳ | Dune-Dredger country on the west; convoys only ⏳ |
-| Airship (Mainspring High Harbour → Tianshou / Faarfii) | ~1 day to Tianshou ⏳ | Horolon-licensed clearance required; see [[06 Economy & Trade/Trade Routes & Caravans]] |
+| Mode                                                   | Speed                                           | Notes                                                                                           |
+| ------------------------------------------------------ | ----------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| On foot                                                | 24 mi/day (8 hrs) → ~42 days end-to-end         | Desert legs need water planning; travel in the Heated Days is dangerous ⏳                       |
+| Artery canal / river                                   | 120 mi/day → ~8 days end-to-end                 | Water-galleons for cargo; express hydrofoils carry passengers and mail Mont↔Milonui in ~8 hrs ⏳ |
+| Off-network (desert)                                   | sand-skimmers (pressurized-air ground effect) ⏳ | Dune-Dredger country on the west; convoys only ⏳                                                |
+
 
 Seasonal note: desert legs off the Arteries are banned by Cronarchy proclamation during **The Heated Days** except for licensed convoys ⏳; passage prices in [[06 Economy & Trade/Prices & Daily Life]].
 
@@ -106,12 +109,6 @@ Uses & predators: creosote resin waterproofs hulls and seals Artery joints ⏳; 
 A single mountain near the center of the continent, **taller than it is wide** — almost stalagmite-shaped, nearly **3 miles high**. Geologists cannot explain its origin. For centuries it was the neutral **meeting place of the four cultures** — summits and peace talks between envoys and leaders. It houses the [[02 Continent & Geography/The Mont and the Spire#The Heart-Engine|Heart-Engine]], and the capital [[10 Settlements & Locations/Mainspring]] is built into and upon it. It was once within Ignan territory but is now under direct Horolonian control. See [[02 Continent & Geography/The Mont and the Spire]] for its Primordial names.
 
 ## See also
-- [[03 Nations & Politics/Horolon]], [[04 History & Timeline/History of Chaturstahn]], [[02 Continent & Geography/Geography of Chaturstahn]], the four [[02 Continent & Geography/Provinces|Provinces]], [[10 Settlements & Locations/The Arteries]], [[10 Settlements & Locations/Celestis]], [[10 Settlements & Locations/The Vayudhara]]
+- [[Horolon]], [[History of Chaturstahn]], [[Geography of Chaturstahn]], [[Provinces]], [[The Arteries]], [[Celestis]], [[The Vayudhara]]
 
-## Open Questions
-- Are the four elemental portals still open/leaking energy, or did Celestis's fall (2424) change them?
-- What exactly was the pre-2424 climate enchantment holding the interior green — Celestis's, the portals', or something older?
-- What lives in the deep Singing Sands that makes the dunes drone?
-- Confirm the per-region flora/fauna and temperature figures marked ⏳ (logged in [[12 Campaign & Meta/Approvals Pending]]).
-- Confirm **the Rimeshield** as the sixth region's Common name (paired with the Thirstlands rename — see [[02 Continent & Geography/Geography of Chaturstahn]]). ⏳
-- See [[12 Campaign & Meta/Open Questions]] for the master list of unresolved lore gaps.
+
