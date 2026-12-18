@@ -8,3 +8,4 @@
 ---
 ## Active Tasks
 - [ ] **[POLISH]** For ALL entries, including Canonical, perform a rewrite in a prose more consistent with a lore bible wiki. This is to fix user written "rough draft" concepts as well as the stilted writing style of the less creative AI entries.
+- [ ] [RECONCILE] For ALL currently existing proposals, reconcile and determine if the proposal has merit, or should be discarded. If it should be discarded, remove it. If it should remain for review or expansion, perform a polish and expand action.
